@@ -62,6 +62,5 @@ To verify the live API, generate packs for **Artificial Intelligence**, **Python
 - [Groq API quickstart](https://console.groq.com/docs/quickstart)
 - [Groq supported models](https://console.groq.com/docs/models)
 - [Streamlit documentation](https://docs.streamlit.io/)
-- DAKH EDU SOLUTIONS Official Internship Project Completion & Submission Guide (Project 05)
 
 The project was created with AI-assisted development; no third-party project source code was copied. AI-generated educational output may contain inaccuracies and should be reviewed before submission.
