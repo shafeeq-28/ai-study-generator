@@ -68,7 +68,8 @@ with st.sidebar:
     user_key = st.text_input("Groq API key (optional)", type="password",
                              help="Used for this session only. Never included in downloaded notes.",
                              placeholder="gsk_…") if not server_key else ""
-    st.link_button("Get an API key", "https://console.groq.com/keys", width="stretch")
+    if not server_key:
+        st.link_button("Get an API key", "https://console.groq.com/keys", width="stretch")
     st.caption("Model: " + model)
     st.divider()
     st.markdown("### How to use")
@@ -97,7 +98,7 @@ with left:
         st.caption("Your topic is sent to Groq when you generate. Avoid personal or sensitive information.")
         st.divider()
         sample = st.button("Explore the example", width="stretch")
-        st.caption("View a reviewed Artificial Intelligence pack without an API key.")
+        st.caption("Explore a reviewed Artificial Intelligence study pack.")
     st.markdown("##### Quick study format")
     a, b = st.columns(2)
     a.metric("Questions", "5")
