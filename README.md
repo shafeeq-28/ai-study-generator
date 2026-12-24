@@ -1,6 +1,10 @@
 # StudyForge AI — AI Study Notes & Quiz Generator
 
 A beginner-friendly Generative AI internship project for DAKH EDU SOLUTIONS. Enter any educational topic, select the difficulty and language, and generate concise study notes, exactly five multiple-choice questions, and an explained answer key using Groq.
+## Live Link
+
+https://studyforge-ai-shafeeq.streamlit.app/
+
 
 ## Features
 
